@@ -1,0 +1,23 @@
+{
+  "indian_ocean": {
+    "region": "indian_ocean",
+    "total_index_records": 3212688,
+    "regional_records": 761070,
+    "downloaded_profiles": 249,
+    "collection_date": "2025-09-13T15:01:09.767252"
+  },
+  "arabian_sea": {
+    "region": "arabian_sea",
+    "total_index_records": 3212688,
+    "regional_records": 86052,
+    "downloaded_profiles": 218,
+    "collection_date": "2025-09-13T15:10:19.840900"
+  },
+  "bay_of_bengal": {
+    "region": "bay_of_bengal",
+    "total_index_records": 3212688,
+    "regional_records": 48897,
+    "downloaded_profiles": 233,
+    "collection_date": "2025-09-13T15:19:04.764406"
+  }
+}

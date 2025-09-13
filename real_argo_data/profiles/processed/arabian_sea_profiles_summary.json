@@ -1,0 +1,5876 @@
+[
+  {
+    "file": "R6990610_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T14:11:50",
+    "latitude": 20.633,
+    "longitude": 62.467,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      35.400001525878906,
+      2009.5999755859375
+    ],
+    "temp_range": [
+      3.1419999599456787,
+      26.854000091552734
+    ],
+    "sal_range": [
+      34.849998474121094,
+      36.54999923706055
+    ]
+  },
+  {
+    "file": "R1902672_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T14:06:27",
+    "latitude": 18.117,
+    "longitude": 69.233,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1984.5
+    ],
+    "temp_range": [
+      3.197000026702881,
+      27.516000747680664
+    ],
+    "sal_range": [
+      34.845001220703125,
+      36.6879997253418
+    ]
+  },
+  {
+    "file": "R5907084_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T13:58:55",
+    "latitude": 18.833,
+    "longitude": 63.783,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      1982.199951171875
+    ],
+    "temp_range": [
+      3.1559998989105225,
+      26.339000701904297
+    ],
+    "sal_range": [
+      34.85100173950195,
+      36.930999755859375
+    ]
+  },
+  {
+    "file": "R7901128_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T13:57:56",
+    "latitude": 16.867,
+    "longitude": 65.083,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1988.0
+    ],
+    "temp_range": [
+      3.1530001163482666,
+      26.610000610351562
+    ],
+    "sal_range": [
+      34.847999572753906,
+      36.48099899291992
+    ]
+  },
+  {
+    "file": "R2903145_066.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T13:57:25",
+    "latitude": 9.933,
+    "longitude": 54.775,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1414,
+    "depth_range": [
+      0.7599999904632568,
+      2009.239990234375
+    ],
+    "temp_range": [
+      2.7820000648498535,
+      26.104999542236328
+    ],
+    "sal_range": [
+      34.79899978637695,
+      35.79600143432617
+    ]
+  },
+  {
+    "file": "R2903956_094.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T10:52:20",
+    "latitude": 23.341,
+    "longitude": 60.868,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 487,
+    "depth_range": [
+      0.0,
+      971.5
+    ],
+    "temp_range": [
+      9.508000373840332,
+      27.84600067138672
+    ],
+    "sal_range": [
+      35.465999603271484,
+      36.8120002746582
+    ]
+  },
+  {
+    "file": "R5907180_020.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T07:08:31",
+    "latitude": 17.3,
+    "longitude": 69.283,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      2001.4000244140625
+    ],
+    "temp_range": [
+      3.124000072479248,
+      27.601999282836914
+    ],
+    "sal_range": [
+      34.810001373291016,
+      36.630001068115234
+    ]
+  },
+  {
+    "file": "R4903839_077.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T06:48:20",
+    "latitude": 23.346,
+    "longitude": 59.599,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1009,
+    "depth_range": [
+      0.20000000298023224,
+      2015.4000244140625
+    ],
+    "temp_range": [
+      3.117000102996826,
+      30.266000747680664
+    ],
+    "sal_range": [
+      34.84299850463867,
+      37.48400115966797
+    ]
+  },
+  {
+    "file": "R5907141_077.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T06:46:20",
+    "latitude": 24.369,
+    "longitude": 60.328,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 994,
+    "depth_range": [
+      0.30000001192092896,
+      1985.4000244140625
+    ],
+    "temp_range": [
+      3.1740000247955322,
+      29.011999130249023
+    ],
+    "sal_range": [
+      34.84400177001953,
+      37.35499954223633
+    ]
+  },
+  {
+    "file": "R2902272_233.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T05:25:55",
+    "latitude": 20.681,
+    "longitude": 62.182,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1049,
+    "depth_range": [
+      4.25,
+      1989.4200439453125
+    ],
+    "temp_range": [
+      3.220979928970337,
+      26.264799118041992
+    ],
+    "sal_range": [
+      34.86429977416992,
+      36.49549865722656
+    ]
+  },
+  {
+    "file": "R1902751_081.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T03:40:04",
+    "latitude": 20.517,
+    "longitude": 62.359,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2645,
+    "depth_range": [
+      0.20000000298023224,
+      2003.5999755859375
+    ],
+    "temp_range": [
+      3.125,
+      26.649799346923828
+    ],
+    "sal_range": [
+      34.83599853515625,
+      36.45399856567383
+    ]
+  },
+  {
+    "file": "R2903149_066.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T03:00:21",
+    "latitude": 10.619,
+    "longitude": 60.111,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1379,
+    "depth_range": [
+      0.6000000238418579,
+      2013.52001953125
+    ],
+    "temp_range": [
+      2.8949999809265137,
+      26.44499969482422
+    ],
+    "sal_range": [
+      34.80500030517578,
+      35.81999969482422
+    ]
+  },
+  {
+    "file": "R2903955_076.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-09T00:19:20",
+    "latitude": 24.662,
+    "longitude": 60.188,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 892,
+    "depth_range": [
+      0.10000000149011612,
+      1781.0
+    ],
+    "temp_range": [
+      3.742000102996826,
+      29.264999389648438
+    ],
+    "sal_range": [
+      34.891998291015625,
+      37.154998779296875
+    ]
+  },
+  {
+    "file": "R2903142_102.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-08T23:27:14",
+    "latitude": 11.613,
+    "longitude": 62.673,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      1582.47998046875,
+      2023.0400390625
+    ],
+    "temp_range": [
+      2.9079999923706055,
+      4.571000099182129
+    ],
+    "sal_range": [
+      3.51200008392334,
+      37.487998962402344
+    ]
+  },
+  {
+    "file": "R1902671_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-08T14:03:19",
+    "latitude": 18.9,
+    "longitude": 69.3,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      1983.199951171875
+    ],
+    "temp_range": [
+      3.2160000801086426,
+      27.51099967956543
+    ],
+    "sal_range": [
+      34.845001220703125,
+      36.68000030517578
+    ]
+  },
+  {
+    "file": "R1901897_267.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-08T11:41:01",
+    "latitude": 17.744,
+    "longitude": 63.198,
+    "institution": "BO",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      23.899999618530273,
+      2000.5999755859375
+    ],
+    "temp_range": [
+      3.121000051498413,
+      25.989999771118164
+    ],
+    "sal_range": [
+      34.87699890136719,
+      36.3390007019043
+    ]
+  },
+  {
+    "file": "R1902660_039.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-08T07:23:35",
+    "latitude": 24.299,
+    "longitude": 60.886,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2601,
+    "depth_range": [
+      0.20000000298023224,
+      1994.5999755859375
+    ],
+    "temp_range": [
+      3.1710000038146973,
+      28.15399932861328
+    ],
+    "sal_range": [
+      34.85200119018555,
+      36.849998474121094
+    ]
+  },
+  {
+    "file": "R2903147_066.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-08T06:05:05",
+    "latitude": 13.344,
+    "longitude": 61.76,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1430,
+    "depth_range": [
+      0.6399999856948853,
+      2013.56005859375
+    ],
+    "temp_range": [
+      3.0820000171661377,
+      26.440000534057617
+    ],
+    "sal_range": [
+      34.83700180053711,
+      36.0099983215332
+    ]
+  },
+  {
+    "file": "R2902306_050.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-08T02:56:09",
+    "latitude": 18.711,
+    "longitude": 62.783,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1050,
+    "depth_range": [
+      4.159999847412109,
+      1997.4100341796875
+    ],
+    "temp_range": [
+      3.0757699012756348,
+      26.356800079345703
+    ],
+    "sal_range": [
+      34.839298248291016,
+      36.4984016418457
+    ]
+  },
+  {
+    "file": "R6903059_493.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-08T01:58:30",
+    "latitude": 18.255,
+    "longitude": 59.269,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1003,
+    "depth_range": [
+      0.20000000298023224,
+      1972.5999755859375
+    ],
+    "temp_range": [
+      3.2320001125335693,
+      26.18600082397461
+    ],
+    "sal_range": [
+      34.875999450683594,
+      36.40999984741211
+    ]
+  },
+  {
+    "file": "R1902734_047.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T22:45:20",
+    "latitude": 22.195,
+    "longitude": 62.033,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1008,
+    "depth_range": [
+      0.30000001192092896,
+      2013.0999755859375
+    ],
+    "temp_range": [
+      3.1559998989105225,
+      26.320999145507812
+    ],
+    "sal_range": [
+      34.85200119018555,
+      36.441001892089844
+    ]
+  },
+  {
+    "file": "R6990700_033.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T21:30:19",
+    "latitude": 23.759,
+    "longitude": 61.735,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2679,
+    "depth_range": [
+      0.20000000298023224,
+      2003.300048828125
+    ],
+    "temp_range": [
+      3.243000030517578,
+      28.107099533081055
+    ],
+    "sal_range": [
+      34.85200119018555,
+      37.15700149536133
+    ]
+  },
+  {
+    "file": "R2902203_348.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T13:27:30",
+    "latitude": 14.711,
+    "longitude": 65.829,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.199999809265137,
+      2000.0
+    ],
+    "temp_range": [
+      2.9149999618530273,
+      26.58799934387207
+    ],
+    "sal_range": [
+      14.595999717712402,
+      15.343000411987305
+    ]
+  },
+  {
+    "file": "R2903956_093.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T08:51:20",
+    "latitude": 23.432,
+    "longitude": 60.813,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 501,
+    "depth_range": [
+      0.20000000298023224,
+      999.4000244140625
+    ],
+    "temp_range": [
+      9.267999649047852,
+      26.555999755859375
+    ],
+    "sal_range": [
+      35.44200134277344,
+      37.48699951171875
+    ]
+  },
+  {
+    "file": "R1902751_080.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T07:03:08",
+    "latitude": 20.568,
+    "longitude": 62.378,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2641,
+    "depth_range": [
+      0.4000000059604645,
+      2004.9000244140625
+    ],
+    "temp_range": [
+      3.1549999713897705,
+      26.676000595092773
+    ],
+    "sal_range": [
+      34.8390007019043,
+      36.47600173950195
+    ]
+  },
+  {
+    "file": "R4903839_076.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T04:56:20",
+    "latitude": 23.496,
+    "longitude": 59.395,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 88,
+    "depth_range": [
+      0.20000000298023224,
+      173.60000610351562
+    ],
+    "temp_range": [
+      20.145999908447266,
+      30.458999633789062
+    ],
+    "sal_range": [
+      36.465999603271484,
+      37.154998779296875
+    ]
+  },
+  {
+    "file": "R5907141_076.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T04:49:20",
+    "latitude": 23.961,
+    "longitude": 60.463,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1004,
+    "depth_range": [
+      0.20000000298023224,
+      2005.0
+    ],
+    "temp_range": [
+      3.186000108718872,
+      29.150999069213867
+    ],
+    "sal_range": [
+      34.845001220703125,
+      37.36399841308594
+    ]
+  },
+  {
+    "file": "R2903955_075.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-07T02:49:20",
+    "latitude": 24.405,
+    "longitude": 60.428,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 998,
+    "depth_range": [
+      0.30000001192092896,
+      1992.9000244140625
+    ],
+    "temp_range": [
+      3.1019999980926514,
+      29.628000259399414
+    ],
+    "sal_range": [
+      34.8489990234375,
+      37.189998626708984
+    ]
+  },
+  {
+    "file": "R1902194_267.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-06T19:53:16",
+    "latitude": 0.619,
+    "longitude": 70.99,
+    "institution": "AO",
+    "platform_type": "863",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.0,
+      1948.25
+    ],
+    "temp_range": [
+      3.1187000274658203,
+      29.6200008392334
+    ],
+    "sal_range": [
+      29.207700729370117,
+      29.709999084472656
+    ]
+  },
+  {
+    "file": "R5907085_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-06T14:05:26",
+    "latitude": 7.483,
+    "longitude": 69.3,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1962.9000244140625
+    ],
+    "temp_range": [
+      2.9690001010894775,
+      29.094999313354492
+    ],
+    "sal_range": [
+      34.79899978637695,
+      36.459999084472656
+    ]
+  },
+  {
+    "file": "R2902201_348.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-06T13:05:40",
+    "latitude": 22.827,
+    "longitude": 60.787,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.400000095367432,
+      2000.699951171875
+    ],
+    "temp_range": [
+      3.319000005722046,
+      26.784000396728516
+    ],
+    "sal_range": null
+  },
+  {
+    "file": "R2902771_221.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-06T05:26:49",
+    "latitude": 3.758,
+    "longitude": 76.43,
+    "institution": "HZ",
+    "platform_type": "841",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      1978.300048828125
+    ],
+    "temp_range": [
+      2.989000082015991,
+      28.988000869750977
+    ],
+    "sal_range": [
+      34.792999267578125,
+      35.32099914550781
+    ]
+  },
+  {
+    "file": "R1902673_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-05T14:06:52",
+    "latitude": 12.867,
+    "longitude": 69.617,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      2030.0999755859375
+    ],
+    "temp_range": [
+      3.002000093460083,
+      27.555999755859375
+    ],
+    "sal_range": [
+      34.8129997253418,
+      36.56700134277344
+    ]
+  },
+  {
+    "file": "R6990715_019.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-05T12:00:25",
+    "latitude": 10.133,
+    "longitude": 68.633,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      2003.699951171875
+    ],
+    "temp_range": [
+      2.9140000343322754,
+      28.224000930786133
+    ],
+    "sal_range": [
+      34.79199981689453,
+      36.51300048828125
+    ]
+  },
+  {
+    "file": "R1902751_079.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-05T10:28:51",
+    "latitude": 20.607,
+    "longitude": 62.383,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2645,
+    "depth_range": [
+      0.30000001192092896,
+      2003.800048828125
+    ],
+    "temp_range": [
+      3.246999979019165,
+      26.89699935913086
+    ],
+    "sal_range": [
+      34.84600067138672,
+      36.44300079345703
+    ]
+  },
+  {
+    "file": "R2903956_092.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-05T06:57:20",
+    "latitude": 23.219,
+    "longitude": 60.426,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 522,
+    "depth_range": [
+      0.0,
+      1041.5999755859375
+    ],
+    "temp_range": [
+      8.862000465393066,
+      25.26300048828125
+    ],
+    "sal_range": [
+      35.39799880981445,
+      37.4010009765625
+    ]
+  },
+  {
+    "file": "R4903839_075.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-05T02:55:20",
+    "latitude": 23.854,
+    "longitude": 59.17,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1002,
+    "depth_range": [
+      0.10000000149011612,
+      2001.300048828125
+    ],
+    "temp_range": [
+      3.2290000915527344,
+      30.18400001525879
+    ],
+    "sal_range": [
+      34.85200119018555,
+      37.23899841308594
+    ]
+  },
+  {
+    "file": "R5907141_075.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-05T02:44:20",
+    "latitude": 23.564,
+    "longitude": 60.339,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1008,
+    "depth_range": [
+      0.10000000149011612,
+      2014.0
+    ],
+    "temp_range": [
+      3.11299991607666,
+      29.802000045776367
+    ],
+    "sal_range": [
+      34.8390007019043,
+      37.24100112915039
+    ]
+  },
+  {
+    "file": "R2903955_074.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-05T00:51:20",
+    "latitude": 23.973,
+    "longitude": 60.604,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 998,
+    "depth_range": [
+      0.4000000059604645,
+      1993.199951171875
+    ],
+    "temp_range": [
+      3.252000093460083,
+      27.17099952697754
+    ],
+    "sal_range": [
+      34.86199951171875,
+      36.92900085449219
+    ]
+  },
+  {
+    "file": "R1902734_046.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T22:43:20",
+    "latitude": 22.214,
+    "longitude": 62.079,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 993,
+    "depth_range": [
+      0.10000000149011612,
+      1983.5
+    ],
+    "temp_range": [
+      3.1989998817443848,
+      26.86400032043457
+    ],
+    "sal_range": [
+      34.854000091552734,
+      36.439998626708984
+    ]
+  },
+  {
+    "file": "R1901898_266.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T21:29:17",
+    "latitude": 13.511,
+    "longitude": 53.023,
+    "institution": "BO",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      25.399999618530273,
+      2001.199951171875
+    ],
+    "temp_range": [
+      3.3350000381469727,
+      25.746999740600586
+    ],
+    "sal_range": [
+      34.902000427246094,
+      36.0880012512207
+    ]
+  },
+  {
+    "file": "R2902769_210.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T15:34:54",
+    "latitude": 0.706,
+    "longitude": 72.001,
+    "institution": "HZ",
+    "platform_type": "841",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.0,
+      1963.699951171875
+    ],
+    "temp_range": [
+      3.0360000133514404,
+      29.82699966430664
+    ],
+    "sal_range": [
+      34.79499816894531,
+      35.21200180053711
+    ]
+  },
+  {
+    "file": "R6990612_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T14:09:03",
+    "latitude": 11.767,
+    "longitude": 65.4,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      2028.0999755859375
+    ],
+    "temp_range": [
+      2.7929999828338623,
+      27.485000610351562
+    ],
+    "sal_range": [
+      34.8129997253418,
+      36.46500015258789
+    ]
+  },
+  {
+    "file": "R1902482_084.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T13:44:27",
+    "latitude": 4.691,
+    "longitude": 69.83,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1386,
+    "depth_range": [
+      0.5600000023841858,
+      2007.1600341796875
+    ],
+    "temp_range": [
+      2.9010000228881836,
+      29.492000579833984
+    ],
+    "sal_range": [
+      34.79800033569336,
+      35.71799850463867
+    ]
+  },
+  {
+    "file": "R1902472_084.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T07:53:40",
+    "latitude": 1.215,
+    "longitude": 60.125,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1391,
+    "depth_range": [
+      0.6399999856948853,
+      2016.5999755859375
+    ],
+    "temp_range": [
+      2.6740000247955322,
+      28.933000564575195
+    ],
+    "sal_range": [
+      34.7760009765625,
+      35.564998626708984
+    ]
+  },
+  {
+    "file": "R3902669_020.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T06:55:27",
+    "latitude": 18.817,
+    "longitude": 63.883,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      2009.0
+    ],
+    "temp_range": [
+      3.1459999084472656,
+      26.086000442504883
+    ],
+    "sal_range": [
+      34.832000732421875,
+      36.3489990234375
+    ]
+  },
+  {
+    "file": "R1902458_082.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T05:10:19",
+    "latitude": 11.685,
+    "longitude": 67.299,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 589,
+    "depth_range": [
+      2.200000047683716,
+      1949.300048828125
+    ],
+    "temp_range": [
+      3.146899938583374,
+      27.650999069213867
+    ],
+    "sal_range": [
+      34.81999969482422,
+      36.51300048828125
+    ]
+  },
+  {
+    "file": "R1902289_040.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-04T01:29:55",
+    "latitude": 6.105,
+    "longitude": 69.077,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.199999809265137,
+      1973.5
+    ],
+    "temp_range": [
+      2.934999942779541,
+      29.010000228881836
+    ],
+    "sal_range": [
+      34.79800033569336,
+      36.430999755859375
+    ]
+  },
+  {
+    "file": "R1902751_078.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T14:00:25",
+    "latitude": 20.642,
+    "longitude": 62.376,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2628,
+    "depth_range": [
+      0.30000001192092896,
+      1998.199951171875
+    ],
+    "temp_range": [
+      3.26200008392334,
+      26.32670021057129
+    ],
+    "sal_range": [
+      34.847999572753906,
+      36.45899963378906
+    ]
+  },
+  {
+    "file": "R3902573_059.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T13:50:25",
+    "latitude": 9.367,
+    "longitude": 67.917,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.10000000149011612,
+      1985.300048828125
+    ],
+    "temp_range": [
+      3.0230000019073486,
+      28.29599952697754
+    ],
+    "sal_range": [
+      34.81700134277344,
+      36.50299835205078
+    ]
+  },
+  {
+    "file": "R2903895_059.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T13:44:54",
+    "latitude": 9.383,
+    "longitude": 58.65,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      2033.699951171875
+    ],
+    "temp_range": [
+      2.736999988555908,
+      24.736000061035156
+    ],
+    "sal_range": [
+      34.801998138427734,
+      35.87699890136719
+    ]
+  },
+  {
+    "file": "R7901136_083.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T13:25:00",
+    "latitude": 16.326,
+    "longitude": 69.329,
+    "institution": "IN",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 278,
+    "depth_range": [
+      0.4000000059604645,
+      1966.9000244140625
+    ],
+    "temp_range": [
+      3.3350000381469727,
+      27.219999313354492
+    ],
+    "sal_range": [
+      34.85100173950195,
+      36.63600158691406
+    ]
+  },
+  {
+    "file": "R7902287_019.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T11:56:25",
+    "latitude": 8.817,
+    "longitude": 66.833,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      1991.300048828125
+    ],
+    "temp_range": [
+      2.9790000915527344,
+      28.208999633789062
+    ],
+    "sal_range": [
+      34.79399871826172,
+      36.500999450683594
+    ]
+  },
+  {
+    "file": "R2903956_091.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T04:57:20",
+    "latitude": 22.883,
+    "longitude": 60.33,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 518,
+    "depth_range": [
+      0.20000000298023224,
+      1033.0
+    ],
+    "temp_range": [
+      9.017000198364258,
+      25.364999771118164
+    ],
+    "sal_range": [
+      35.415000915527344,
+      37.481998443603516
+    ]
+  },
+  {
+    "file": "R1902457_083.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T04:03:26",
+    "latitude": 6.17,
+    "longitude": 68.954,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 590,
+    "depth_range": [
+      2.200000047683716,
+      2000.9000244140625
+    ],
+    "temp_range": [
+      2.8336000442504883,
+      28.63409996032715
+    ],
+    "sal_range": [
+      34.79600143432617,
+      36.44599914550781
+    ]
+  },
+  {
+    "file": "R4903839_074.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T00:47:20",
+    "latitude": 24.056,
+    "longitude": 59.153,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1003,
+    "depth_range": [
+      0.10000000149011612,
+      2002.9000244140625
+    ],
+    "temp_range": [
+      3.118000030517578,
+      30.424999237060547
+    ],
+    "sal_range": [
+      34.84299850463867,
+      37.49300003051758
+    ]
+  },
+  {
+    "file": "R5907141_074.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-03T00:41:20",
+    "latitude": 23.42,
+    "longitude": 59.994,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1004,
+    "depth_range": [
+      0.4000000059604645,
+      2005.699951171875
+    ],
+    "temp_range": [
+      3.134000062942505,
+      30.03700065612793
+    ],
+    "sal_range": [
+      34.840999603271484,
+      37.37200164794922
+    ]
+  },
+  {
+    "file": "R2903955_073.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T22:51:20",
+    "latitude": 23.502,
+    "longitude": 60.68,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1008,
+    "depth_range": [
+      0.4000000059604645,
+      2013.5
+    ],
+    "temp_range": [
+      3.2260000705718994,
+      29.541000366210938
+    ],
+    "sal_range": [
+      34.85900115966797,
+      37.35100173950195
+    ]
+  },
+  {
+    "file": "R2903138_101.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T15:13:31",
+    "latitude": 6.298,
+    "longitude": 64.792,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1341,
+    "depth_range": [
+      0.6000000238418579,
+      2005.3599853515625
+    ],
+    "temp_range": [
+      3.003000020980835,
+      28.437999725341797
+    ],
+    "sal_range": [
+      34.801998138427734,
+      36.49599838256836
+    ]
+  },
+  {
+    "file": "R4903777_059.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T14:00:58",
+    "latitude": 8.333,
+    "longitude": 66.117,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      2012.699951171875
+    ],
+    "temp_range": [
+      2.871000051498413,
+      28.48200035095215
+    ],
+    "sal_range": [
+      34.801998138427734,
+      36.50600051879883
+    ]
+  },
+  {
+    "file": "R4903783_059.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T13:22:00",
+    "latitude": 5.129,
+    "longitude": 67.166,
+    "institution": "IN",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 280,
+    "depth_range": [
+      0.30000001192092896,
+      2000.0999755859375
+    ],
+    "temp_range": [
+      2.943000078201294,
+      29.35700035095215
+    ],
+    "sal_range": [
+      34.78900146484375,
+      36.38399887084961
+    ]
+  },
+  {
+    "file": "R5907092_081.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T13:20:00",
+    "latitude": 13.623,
+    "longitude": 63.499,
+    "institution": "IN",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 276,
+    "depth_range": [
+      0.30000001192092896,
+      1964.800048828125
+    ],
+    "temp_range": [
+      3.132999897003174,
+      26.461999893188477
+    ],
+    "sal_range": [
+      34.83100128173828,
+      36.34199905395508
+    ]
+  },
+  {
+    "file": "R6990716_019.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T11:56:29",
+    "latitude": 10.75,
+    "longitude": 68.717,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      35.400001525878906,
+      2003.0
+    ],
+    "temp_range": [
+      2.9700000286102295,
+      27.945999145507812
+    ],
+    "sal_range": [
+      34.808998107910156,
+      36.512001037597656
+    ]
+  },
+  {
+    "file": "R6990514_108.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T07:01:21",
+    "latitude": 16.454,
+    "longitude": 67.02,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 3053,
+    "depth_range": [
+      0.20000000298023224,
+      1025.199951171875
+    ],
+    "temp_range": [
+      8.603699684143066,
+      26.676700592041016
+    ],
+    "sal_range": [
+      35.36800003051758,
+      36.555999755859375
+    ]
+  },
+  {
+    "file": "R4903660_108.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T07:01:18",
+    "latitude": 17.003,
+    "longitude": 58.72,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 3008,
+    "depth_range": [
+      0.0,
+      1015.5
+    ],
+    "temp_range": [
+      8.746100425720215,
+      25.084400177001953
+    ],
+    "sal_range": [
+      35.395999908447266,
+      36.27899932861328
+    ]
+  },
+  {
+    "file": "R6990503_128.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T06:39:15",
+    "latitude": 0.759,
+    "longitude": 77.144,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2018,
+    "depth_range": [
+      0.4000000059604645,
+      995.2000122070312
+    ],
+    "temp_range": [
+      6.671599864959717,
+      29.54949951171875
+    ],
+    "sal_range": [
+      34.81999969482422,
+      35.374000549316406
+    ]
+  },
+  {
+    "file": "R3902657_046.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T06:35:30",
+    "latitude": 23.962,
+    "longitude": 61.189,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1008,
+    "depth_range": [
+      0.30000001192092896,
+      2014.199951171875
+    ],
+    "temp_range": [
+      3.303999900817871,
+      27.540000915527344
+    ],
+    "sal_range": [
+      34.86899948120117,
+      36.981998443603516
+    ]
+  },
+  {
+    "file": "R2902206_347.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T05:56:33",
+    "latitude": 10.29,
+    "longitude": 69.999,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.5,
+      1998.699951171875
+    ],
+    "temp_range": [
+      3.0280001163482666,
+      28.16200065612793
+    ],
+    "sal_range": [
+      35.922000885009766,
+      37.308998107910156
+    ]
+  },
+  {
+    "file": "R2903140_101.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T04:20:28",
+    "latitude": 6.883,
+    "longitude": 67.786,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1399,
+    "depth_range": [
+      0.5199999809265137,
+      2013.43994140625
+    ],
+    "temp_range": [
+      2.9019999504089355,
+      28.808000564575195
+    ],
+    "sal_range": [
+      34.79899978637695,
+      36.45199966430664
+    ]
+  },
+  {
+    "file": "R1902455_083.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-02T01:26:15",
+    "latitude": 3.272,
+    "longitude": 75.371,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 591,
+    "depth_range": [
+      2.299999952316284,
+      1999.699951171875
+    ],
+    "temp_range": [
+      3.0360000133514404,
+      28.840200424194336
+    ],
+    "sal_range": [
+      34.79600143432617,
+      36.10300064086914
+    ]
+  },
+  {
+    "file": "R1902734_045.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T22:48:20",
+    "latitude": 22.215,
+    "longitude": 62.08,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 999,
+    "depth_range": [
+      0.4000000059604645,
+      1995.5
+    ],
+    "temp_range": [
+      3.180000066757202,
+      26.85700035095215
+    ],
+    "sal_range": [
+      34.854000091552734,
+      36.446998596191406
+    ]
+  },
+  {
+    "file": "R2903137_101.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T20:50:31",
+    "latitude": 9.28,
+    "longitude": 52.705,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1334,
+    "depth_range": [
+      0.47999998927116394,
+      2005.800048828125
+    ],
+    "temp_range": [
+      3.2249999046325684,
+      26.06100082397461
+    ],
+    "sal_range": [
+      34.83000183105469,
+      35.529998779296875
+    ]
+  },
+  {
+    "file": "R1902751_077.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T17:20:22",
+    "latitude": 20.69,
+    "longitude": 62.369,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2867,
+    "depth_range": [
+      0.30000001192092896,
+      1990.5
+    ],
+    "temp_range": [
+      3.2660000324249268,
+      25.675100326538086
+    ],
+    "sal_range": [
+      34.847999572753906,
+      36.44900131225586
+    ]
+  },
+  {
+    "file": "R7901016_075.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T12:49:30",
+    "latitude": 14.518,
+    "longitude": 58.613,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1009,
+    "depth_range": [
+      0.0,
+      1973.699951171875
+    ],
+    "temp_range": [
+      3.4790000915527344,
+      24.16200065612793
+    ],
+    "sal_range": [
+      34.86000061035156,
+      35.89699935913086
+    ]
+  },
+  {
+    "file": "R1902286_040.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T12:45:01",
+    "latitude": 3.727,
+    "longitude": 63.394,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.199999809265137,
+      2001.5
+    ],
+    "temp_range": [
+      2.8510000705718994,
+      29.652000427246094
+    ],
+    "sal_range": [
+      34.790000915527344,
+      36.051998138427734
+    ]
+  },
+  {
+    "file": "R5907179_019.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T12:06:25",
+    "latitude": 11.85,
+    "longitude": 67.983,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      2057.60009765625
+    ],
+    "temp_range": [
+      2.947999954223633,
+      27.731000900268555
+    ],
+    "sal_range": [
+      34.803001403808594,
+      36.520999908447266
+    ]
+  },
+  {
+    "file": "R1902756_018.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T09:31:20",
+    "latitude": 15.058,
+    "longitude": 54.028,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 986,
+    "depth_range": [
+      0.0,
+      1982.5999755859375
+    ],
+    "temp_range": [
+      3.26200008392334,
+      23.325000762939453
+    ],
+    "sal_range": [
+      34.861000061035156,
+      35.827999114990234
+    ]
+  },
+  {
+    "file": "R6990611_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T08:51:53",
+    "latitude": 22.0,
+    "longitude": 66.867,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      1656.199951171875
+    ],
+    "temp_range": [
+      4.486000061035156,
+      28.524999618530273
+    ],
+    "sal_range": [
+      34.9630012512207,
+      36.7599983215332
+    ]
+  },
+  {
+    "file": "R5907107_044.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T04:14:31",
+    "latitude": 0.439,
+    "longitude": 78.554,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.099999904632568,
+      2009.4000244140625
+    ],
+    "temp_range": [
+      2.7920000553131104,
+      29.600000381469727
+    ],
+    "sal_range": [
+      34.7760009765625,
+      35.19499969482422
+    ]
+  },
+  {
+    "file": "R2903956_090.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-09-01T02:57:20",
+    "latitude": 22.851,
+    "longitude": 60.493,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 520,
+    "depth_range": [
+      0.20000000298023224,
+      1037.300048828125
+    ],
+    "temp_range": [
+      9.130999565124512,
+      26.35700035095215
+    ],
+    "sal_range": [
+      35.426998138427734,
+      37.5099983215332
+    ]
+  },
+  {
+    "file": "R4902626_106.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T23:19:00",
+    "latitude": 1.047,
+    "longitude": 56.192,
+    "institution": "ME",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1568,
+    "depth_range": [
+      0.0,
+      1984.9000244140625
+    ],
+    "temp_range": [
+      3.0350000858306885,
+      27.288999557495117
+    ],
+    "sal_range": [
+      34.79399871826172,
+      35.58300018310547
+    ]
+  },
+  {
+    "file": "R4903839_073.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T22:55:20",
+    "latitude": 24.17,
+    "longitude": 59.236,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1013,
+    "depth_range": [
+      0.10000000149011612,
+      2023.0999755859375
+    ],
+    "temp_range": [
+      3.1510000228881836,
+      30.301000595092773
+    ],
+    "sal_range": [
+      34.84700012207031,
+      37.58100128173828
+    ]
+  },
+  {
+    "file": "R5907141_073.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T22:51:20",
+    "latitude": 23.628,
+    "longitude": 59.815,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 991,
+    "depth_range": [
+      0.20000000298023224,
+      1979.4000244140625
+    ],
+    "temp_range": [
+      3.0920000076293945,
+      30.398000717163086
+    ],
+    "sal_range": [
+      34.83700180053711,
+      37.2859992980957
+    ]
+  },
+  {
+    "file": "R1902581_078.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T21:48:30",
+    "latitude": 3.179,
+    "longitude": 74.575,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1000,
+    "depth_range": [
+      0.30000001192092896,
+      1975.5
+    ],
+    "temp_range": [
+      2.9570000171661377,
+      28.832000732421875
+    ],
+    "sal_range": [
+      34.78799819946289,
+      36.013999938964844
+    ]
+  },
+  {
+    "file": "R2903955_072.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T20:56:20",
+    "latitude": 23.197,
+    "longitude": 60.534,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1011,
+    "depth_range": [
+      0.0,
+      2018.800048828125
+    ],
+    "temp_range": [
+      3.2160000801086426,
+      30.246000289916992
+    ],
+    "sal_range": [
+      34.858001708984375,
+      37.018001556396484
+    ]
+  },
+  {
+    "file": "R7902242_029.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T14:06:26",
+    "latitude": 2.817,
+    "longitude": 79.683,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      1963.199951171875
+    ],
+    "temp_range": [
+      3.1040000915527344,
+      29.027999877929688
+    ],
+    "sal_range": [
+      34.70199966430664,
+      35.0369987487793
+    ]
+  },
+  {
+    "file": "R2903464_078.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T12:13:53",
+    "latitude": 3.818,
+    "longitude": 75.691,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 591,
+    "depth_range": [
+      2.299999952316284,
+      1999.800048828125
+    ],
+    "temp_range": [
+      2.9284000396728516,
+      28.98900032043457
+    ],
+    "sal_range": [
+      34.790000915527344,
+      35.875
+    ]
+  },
+  {
+    "file": "R5907167_013.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T10:44:20",
+    "latitude": 14.657,
+    "longitude": 69.218,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1003,
+    "depth_range": [
+      0.4000000059604645,
+      2004.300048828125
+    ],
+    "temp_range": [
+      3.140000104904175,
+      27.482999801635742
+    ],
+    "sal_range": [
+      34.83700180053711,
+      36.56700134277344
+    ]
+  },
+  {
+    "file": "R1902755_013.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T10:44:20",
+    "latitude": 14.657,
+    "longitude": 69.218,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1003,
+    "depth_range": [
+      0.4000000059604645,
+      2004.300048828125
+    ],
+    "temp_range": [
+      3.140000104904175,
+      27.482999801635742
+    ],
+    "sal_range": [
+      34.83700180053711,
+      36.56700134277344
+    ]
+  },
+  {
+    "file": "R2902273_232.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T09:17:20",
+    "latitude": 17.588,
+    "longitude": 68.295,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1052,
+    "depth_range": [
+      4.179999828338623,
+      1996.1099853515625
+    ],
+    "temp_range": [
+      3.1933300495147705,
+      27.166479110717773
+    ],
+    "sal_range": [
+      34.859500885009766,
+      36.657901763916016
+    ]
+  },
+  {
+    "file": "R1902757_045.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T06:47:00",
+    "latitude": 21.076,
+    "longitude": 61.809,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1009,
+    "depth_range": [
+      0.30000001192092896,
+      2014.699951171875
+    ],
+    "temp_range": [
+      3.114000082015991,
+      25.55500030517578
+    ],
+    "sal_range": [
+      34.847999572753906,
+      36.417999267578125
+    ]
+  },
+  {
+    "file": "R7902200_040.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-31T01:08:21",
+    "latitude": 6.471,
+    "longitude": 67.433,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1075,
+    "depth_range": [
+      4.409999847412109,
+      1997.1500244140625
+    ],
+    "temp_range": [
+      2.8310201168060303,
+      29.28738021850586
+    ],
+    "sal_range": [
+      34.78919982910156,
+      36.02690124511719
+    ]
+  },
+  {
+    "file": "R1902751_076.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T20:49:07",
+    "latitude": 20.737,
+    "longitude": 62.359,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2639,
+    "depth_range": [
+      0.30000001192092896,
+      2001.5
+    ],
+    "temp_range": [
+      3.2869999408721924,
+      25.77429962158203
+    ],
+    "sal_range": [
+      34.8489990234375,
+      36.45399856567383
+    ]
+  },
+  {
+    "file": "R5907084_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T14:06:56",
+    "latitude": 18.5,
+    "longitude": 63.8,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1965.300048828125
+    ],
+    "temp_range": [
+      3.1619999408721924,
+      26.17300033569336
+    ],
+    "sal_range": [
+      34.85100173950195,
+      36.42300033569336
+    ]
+  },
+  {
+    "file": "R1902672_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T14:06:03",
+    "latitude": 18.1,
+    "longitude": 69.483,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      2001.800048828125
+    ],
+    "temp_range": [
+      3.134000062942505,
+      27.420000076293945
+    ],
+    "sal_range": [
+      34.8390007019043,
+      36.62099838256836
+    ]
+  },
+  {
+    "file": "R6990610_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T14:02:55",
+    "latitude": 20.85,
+    "longitude": 62.517,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      2008.9000244140625
+    ],
+    "temp_range": [
+      3.184000015258789,
+      26.634000778198242
+    ],
+    "sal_range": [
+      34.85300064086914,
+      36.452999114990234
+    ]
+  },
+  {
+    "file": "R7901128_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T14:02:26",
+    "latitude": 16.933,
+    "longitude": 65.133,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1935.9000244140625
+    ],
+    "temp_range": [
+      3.2190001010894775,
+      26.513999938964844
+    ],
+    "sal_range": [
+      34.85200119018555,
+      36.45199966430664
+    ]
+  },
+  {
+    "file": "R5907180_019.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T12:08:56",
+    "latitude": 17.367,
+    "longitude": 69.167,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1977.699951171875
+    ],
+    "temp_range": [
+      3.2990000247955322,
+      27.33300018310547
+    ],
+    "sal_range": [
+      34.823001861572266,
+      36.619998931884766
+    ]
+  },
+  {
+    "file": "R2903145_065.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T07:33:09",
+    "latitude": 10.799,
+    "longitude": 54.482,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1469,
+    "depth_range": [
+      0.5199999809265137,
+      2007.280029296875
+    ],
+    "temp_range": [
+      2.946000099182129,
+      23.874000549316406
+    ],
+    "sal_range": [
+      34.808998107910156,
+      35.457000732421875
+    ]
+  },
+  {
+    "file": "R2902272_232.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T05:30:07",
+    "latitude": 20.784,
+    "longitude": 62.355,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1050,
+    "depth_range": [
+      2.4000000953674316,
+      1989.8800048828125
+    ],
+    "temp_range": [
+      3.232919931411743,
+      25.694299697875977
+    ],
+    "sal_range": [
+      34.864601135253906,
+      36.4838981628418
+    ]
+  },
+  {
+    "file": "R2903956_089.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-30T00:59:20",
+    "latitude": 22.964,
+    "longitude": 60.415,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 513,
+    "depth_range": [
+      0.30000001192092896,
+      1023.2000122070312
+    ],
+    "temp_range": [
+      8.980999946594238,
+      29.15399932861328
+    ],
+    "sal_range": [
+      35.4119987487793,
+      36.86800003051758
+    ]
+  },
+  {
+    "file": "R3902490_077.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T23:05:44",
+    "latitude": 0.569,
+    "longitude": 66.052,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2186,
+    "depth_range": [
+      0.0,
+      2019.5
+    ],
+    "temp_range": [
+      2.843400001525879,
+      29.194599151611328
+    ],
+    "sal_range": [
+      34.77899932861328,
+      35.86600112915039
+    ]
+  },
+  {
+    "file": "R1902734_044.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T22:51:20",
+    "latitude": 22.2,
+    "longitude": 62.123,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1007,
+    "depth_range": [
+      0.20000000298023224,
+      2011.199951171875
+    ],
+    "temp_range": [
+      3.0950000286102295,
+      26.881999969482422
+    ],
+    "sal_range": [
+      34.84600067138672,
+      36.441001892089844
+    ]
+  },
+  {
+    "file": "R4903839_072.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T20:55:20",
+    "latitude": 24.288,
+    "longitude": 59.346,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1002,
+    "depth_range": [
+      0.20000000298023224,
+      2000.5999755859375
+    ],
+    "temp_range": [
+      3.2939999103546143,
+      30.641000747680664
+    ],
+    "sal_range": [
+      34.858001708984375,
+      37.52899932861328
+    ]
+  },
+  {
+    "file": "R5907141_072.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T20:48:20",
+    "latitude": 23.735,
+    "longitude": 60.01,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1001,
+    "depth_range": [
+      0.20000000298023224,
+      1998.800048828125
+    ],
+    "temp_range": [
+      3.056999921798706,
+      30.739999771118164
+    ],
+    "sal_range": [
+      34.83599853515625,
+      37.2869987487793
+    ]
+  },
+  {
+    "file": "R2903149_065.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T20:30:09",
+    "latitude": 10.309,
+    "longitude": 59.941,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1489,
+    "depth_range": [
+      0.6000000238418579,
+      2009.1199951171875
+    ],
+    "temp_range": [
+      2.812999963760376,
+      25.743999481201172
+    ],
+    "sal_range": [
+      34.801998138427734,
+      35.83599853515625
+    ]
+  },
+  {
+    "file": "R2903142_101.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T18:56:03",
+    "latitude": 11.637,
+    "longitude": 62.317,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 989,
+    "depth_range": [
+      0.5199999809265137,
+      2017.760009765625
+    ],
+    "temp_range": [
+      2.884999990463257,
+      27.104000091552734
+    ],
+    "sal_range": [
+      4.24399995803833,
+      39.202999114990234
+    ]
+  },
+  {
+    "file": "R2903955_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T18:41:20",
+    "latitude": 23.089,
+    "longitude": 60.066,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1018,
+    "depth_range": [
+      0.10000000149011612,
+      2032.5
+    ],
+    "temp_range": [
+      3.1589999198913574,
+      30.655000686645508
+    ],
+    "sal_range": [
+      34.85300064086914,
+      36.979000091552734
+    ]
+  },
+  {
+    "file": "R1902671_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T14:13:55",
+    "latitude": 19.067,
+    "longitude": 69.05,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      2004.199951171875
+    ],
+    "temp_range": [
+      3.2079999446868896,
+      27.391000747680664
+    ],
+    "sal_range": [
+      34.84700012207031,
+      36.57699966430664
+    ]
+  },
+  {
+    "file": "R1901897_266.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T13:56:01",
+    "latitude": 17.489,
+    "longitude": 62.808,
+    "institution": "BO",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      24.5,
+      1985.800048828125
+    ],
+    "temp_range": [
+      3.0959999561309814,
+      25.597999572753906
+    ],
+    "sal_range": [
+      34.875999450683594,
+      36.33700180053711
+    ]
+  },
+  {
+    "file": "R1902660_038.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T12:54:38",
+    "latitude": 23.475,
+    "longitude": 60.999,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2650,
+    "depth_range": [
+      0.20000000298023224,
+      1992.199951171875
+    ],
+    "temp_range": [
+      3.443000078201294,
+      27.788999557495117
+    ],
+    "sal_range": [
+      34.875,
+      36.97800064086914
+    ]
+  },
+  {
+    "file": "R6903059_492.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T06:46:30",
+    "latitude": 18.335,
+    "longitude": 59.777,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1012,
+    "depth_range": [
+      0.20000000298023224,
+      1983.0
+    ],
+    "temp_range": [
+      3.2079999446868896,
+      25.198999404907227
+    ],
+    "sal_range": [
+      34.874000549316406,
+      36.43000030517578
+    ]
+  },
+  {
+    "file": "R2902306_049.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T04:45:19",
+    "latitude": 18.667,
+    "longitude": 62.712,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1054,
+    "depth_range": [
+      4.260000228881836,
+      1997.510009765625
+    ],
+    "temp_range": [
+      3.0862998962402344,
+      26.36639976501465
+    ],
+    "sal_range": [
+      34.84090042114258,
+      36.51679992675781
+    ]
+  },
+  {
+    "file": "R6990700_032.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T02:54:23",
+    "latitude": 23.754,
+    "longitude": 61.038,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2656,
+    "depth_range": [
+      0.30000001192092896,
+      1997.5999755859375
+    ],
+    "temp_range": [
+      3.446000099182129,
+      27.381399154663086
+    ],
+    "sal_range": [
+      34.869998931884766,
+      36.92100143432617
+    ]
+  },
+  {
+    "file": "R1902751_075.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-29T00:12:16",
+    "latitude": 20.795,
+    "longitude": 62.361,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2647,
+    "depth_range": [
+      0.20000000298023224,
+      1994.300048828125
+    ],
+    "temp_range": [
+      3.23799991607666,
+      25.63159942626953
+    ],
+    "sal_range": [
+      34.847999572753906,
+      36.459999084472656
+    ]
+  },
+  {
+    "file": "R2903147_065.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-28T23:45:48",
+    "latitude": 13.489,
+    "longitude": 61.908,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1442,
+    "depth_range": [
+      0.6399999856948853,
+      2009.6400146484375
+    ],
+    "temp_range": [
+      3.0769999027252197,
+      25.858999252319336
+    ],
+    "sal_range": [
+      34.83700180053711,
+      36.07600021362305
+    ]
+  },
+  {
+    "file": "R2902203_347.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-28T14:34:52",
+    "latitude": 14.87,
+    "longitude": 65.774,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      3.9000000953674316,
+      1900.5
+    ],
+    "temp_range": [
+      3.1419999599456787,
+      26.496000289916992
+    ],
+    "sal_range": [
+      14.449999809265137,
+      15.317000389099121
+    ]
+  },
+  {
+    "file": "R2903956_088.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T22:46:20",
+    "latitude": 23.042,
+    "longitude": 60.103,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 495,
+    "depth_range": [
+      0.4000000059604645,
+      987.2999877929688
+    ],
+    "temp_range": [
+      8.918999671936035,
+      30.110000610351562
+    ],
+    "sal_range": [
+      35.40599822998047,
+      37.1510009765625
+    ]
+  },
+  {
+    "file": "R4903839_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T18:50:20",
+    "latitude": 24.368,
+    "longitude": 59.478,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 998,
+    "depth_range": [
+      0.10000000149011612,
+      1992.9000244140625
+    ],
+    "temp_range": [
+      3.3489999771118164,
+      30.37700080871582
+    ],
+    "sal_range": [
+      34.86199951171875,
+      37.33000183105469
+    ]
+  },
+  {
+    "file": "R1902194_266.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T18:47:41",
+    "latitude": 0.689,
+    "longitude": 70.549,
+    "institution": "AO",
+    "platform_type": "863",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.099999904632568,
+      1999.219970703125
+    ],
+    "temp_range": [
+      2.934999942779541,
+      29.788999557495117
+    ],
+    "sal_range": [
+      29.205900192260742,
+      29.667999267578125
+    ]
+  },
+  {
+    "file": "R5907141_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T18:45:20",
+    "latitude": 23.469,
+    "longitude": 60.151,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 993,
+    "depth_range": [
+      0.20000000298023224,
+      1983.4000244140625
+    ],
+    "temp_range": [
+      3.190000057220459,
+      30.382999420166016
+    ],
+    "sal_range": [
+      34.84600067138672,
+      37.474998474121094
+    ]
+  },
+  {
+    "file": "R2903955_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T16:48:20",
+    "latitude": 23.111,
+    "longitude": 59.497,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 989,
+    "depth_range": [
+      0.30000001192092896,
+      1975.199951171875
+    ],
+    "temp_range": [
+      3.2839999198913574,
+      31.042999267578125
+    ],
+    "sal_range": [
+      34.86399841308594,
+      37.00699996948242
+    ]
+  },
+  {
+    "file": "R5907085_068.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T14:08:27",
+    "latitude": 7.333,
+    "longitude": 69.317,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      2008.699951171875
+    ],
+    "temp_range": [
+      2.7679998874664307,
+      29.440000534057617
+    ],
+    "sal_range": [
+      34.7869987487793,
+      36.42499923706055
+    ]
+  },
+  {
+    "file": "R2902201_347.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T12:53:07",
+    "latitude": 22.849,
+    "longitude": 60.901,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      10.5,
+      1899.5
+    ],
+    "temp_range": [
+      3.565999984741211,
+      26.791000366210938
+    ],
+    "sal_range": null
+  },
+  {
+    "file": "R2902771_220.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T05:28:28",
+    "latitude": 4.174,
+    "longitude": 77.106,
+    "institution": "HZ",
+    "platform_type": "841",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1962.800048828125
+    ],
+    "temp_range": [
+      2.884000062942505,
+      29.33799934387207
+    ],
+    "sal_range": [
+      34.790000915527344,
+      35.57500076293945
+    ]
+  },
+  {
+    "file": "R1902751_074.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-27T03:40:49",
+    "latitude": 20.841,
+    "longitude": 62.358,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2601,
+    "depth_range": [
+      0.30000001192092896,
+      1994.5
+    ],
+    "temp_range": [
+      3.2860000133514404,
+      25.648000717163086
+    ],
+    "sal_range": [
+      34.85200119018555,
+      36.459999084472656
+    ]
+  },
+  {
+    "file": "R1902734_043.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-26T22:49:20",
+    "latitude": 22.174,
+    "longitude": 62.17,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 996,
+    "depth_range": [
+      0.10000000149011612,
+      1989.5999755859375
+    ],
+    "temp_range": [
+      3.2119998931884766,
+      26.645999908447266
+    ],
+    "sal_range": [
+      34.85599899291992,
+      36.46500015258789
+    ]
+  },
+  {
+    "file": "R6990715_018.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-26T16:58:23",
+    "latitude": 10.167,
+    "longitude": 68.683,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      2013.0
+    ],
+    "temp_range": [
+      2.9140000343322754,
+      28.530000686645508
+    ],
+    "sal_range": [
+      34.792999267578125,
+      36.51499938964844
+    ]
+  },
+  {
+    "file": "R1902673_068.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-26T14:06:19",
+    "latitude": 12.833,
+    "longitude": 69.567,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      2010.300048828125
+    ],
+    "temp_range": [
+      3.121000051498413,
+      27.840999603271484
+    ],
+    "sal_range": [
+      34.82500076293945,
+      36.56700134277344
+    ]
+  },
+  {
+    "file": "R2902769_209.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-26T01:21:14",
+    "latitude": 1.139,
+    "longitude": 71.618,
+    "institution": "HZ",
+    "platform_type": "841",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      2007.800048828125
+    ],
+    "temp_range": [
+      2.690000057220459,
+      29.83300018310547
+    ],
+    "sal_range": [
+      34.78099822998047,
+      35.21500015258789
+    ]
+  },
+  {
+    "file": "R2903956_087.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T20:55:20",
+    "latitude": 23.17,
+    "longitude": 59.499,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 500,
+    "depth_range": [
+      0.20000000298023224,
+      997.4000244140625
+    ],
+    "temp_range": [
+      8.623000144958496,
+      30.575000762939453
+    ],
+    "sal_range": [
+      35.374000549316406,
+      37.14799880981445
+    ]
+  },
+  {
+    "file": "R1901898_265.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T19:55:44",
+    "latitude": 13.889,
+    "longitude": 52.192,
+    "institution": "BO",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      23.399999618530273,
+      2000.9000244140625
+    ],
+    "temp_range": [
+      3.1500000953674316,
+      18.716999053955078
+    ],
+    "sal_range": [
+      34.887001037597656,
+      35.810001373291016
+    ]
+  },
+  {
+    "file": "R1902193_266.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T19:12:38",
+    "latitude": 0.324,
+    "longitude": 59.843,
+    "institution": "AO",
+    "platform_type": "863",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.400000095367432,
+      1948.449951171875
+    ],
+    "temp_range": [
+      3.13070011138916,
+      29.099000930786133
+    ],
+    "sal_range": [
+      34.75199890136719,
+      35.63999938964844
+    ]
+  },
+  {
+    "file": "R5907141_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T16:50:20",
+    "latitude": 23.233,
+    "longitude": 59.932,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1017,
+    "depth_range": [
+      0.10000000149011612,
+      2031.0
+    ],
+    "temp_range": [
+      3.181999921798706,
+      31.264999389648438
+    ],
+    "sal_range": [
+      34.845001220703125,
+      37.31999969482422
+    ]
+  },
+  {
+    "file": "R4903839_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T16:47:20",
+    "latitude": 24.414,
+    "longitude": 59.617,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1001,
+    "depth_range": [
+      0.30000001192092896,
+      1998.800048828125
+    ],
+    "temp_range": [
+      3.2730000019073486,
+      30.87700080871582
+    ],
+    "sal_range": [
+      34.85599899291992,
+      37.14099884033203
+    ]
+  },
+  {
+    "file": "R2903955_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T14:37:20",
+    "latitude": 23.412,
+    "longitude": 59.1,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1032,
+    "depth_range": [
+      0.10000000149011612,
+      2062.10009765625
+    ],
+    "temp_range": [
+      3.135999917984009,
+      31.014999389648438
+    ],
+    "sal_range": [
+      34.8489990234375,
+      37.00400161743164
+    ]
+  },
+  {
+    "file": "R6990612_068.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T14:05:55",
+    "latitude": 11.583,
+    "longitude": 65.517,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      1978.0999755859375
+    ],
+    "temp_range": [
+      2.9570000171661377,
+      27.76799964904785
+    ],
+    "sal_range": [
+      34.821998596191406,
+      36.4900016784668
+    ]
+  },
+  {
+    "file": "R3902669_019.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T12:06:23",
+    "latitude": 18.486,
+    "longitude": 63.859,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      2005.9000244140625
+    ],
+    "temp_range": [
+      3.00600004196167,
+      26.47599983215332
+    ],
+    "sal_range": [
+      34.82099914550781,
+      36.50699996948242
+    ]
+  },
+  {
+    "file": "R1902482_083.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T07:21:19",
+    "latitude": 4.722,
+    "longitude": 69.877,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1381,
+    "depth_range": [
+      0.5600000023841858,
+      2005.52001953125
+    ],
+    "temp_range": [
+      2.825000047683716,
+      29.854000091552734
+    ],
+    "sal_range": [
+      34.79399871826172,
+      35.89400100708008
+    ]
+  },
+  {
+    "file": "R1902751_073.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T07:06:56",
+    "latitude": 20.895,
+    "longitude": 62.329,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2640,
+    "depth_range": [
+      0.20000000298023224,
+      2003.699951171875
+    ],
+    "temp_range": [
+      3.2160000801086426,
+      26.1200008392334
+    ],
+    "sal_range": [
+      34.84400177001953,
+      36.45800018310547
+    ]
+  },
+  {
+    "file": "R1902458_081.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T02:39:38",
+    "latitude": 11.638,
+    "longitude": 66.86,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 591,
+    "depth_range": [
+      2.0999999046325684,
+      2000.5
+    ],
+    "temp_range": [
+      2.933300018310547,
+      28.006000518798828
+    ],
+    "sal_range": [
+      34.810001373291016,
+      36.49399948120117
+    ]
+  },
+  {
+    "file": "R1902472_083.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T01:27:46",
+    "latitude": 1.458,
+    "longitude": 58.582,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1370,
+    "depth_range": [
+      0.6399999856948853,
+      2005.47998046875
+    ],
+    "temp_range": [
+      2.9730000495910645,
+      28.441999435424805
+    ],
+    "sal_range": [
+      34.79600143432617,
+      35.611000061035156
+    ]
+  },
+  {
+    "file": "R1902289_039.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-25T01:04:51",
+    "latitude": 5.963,
+    "longitude": 68.829,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.300000190734863,
+      2001.5
+    ],
+    "temp_range": [
+      2.809999942779541,
+      29.305999755859375
+    ],
+    "sal_range": [
+      34.79199981689453,
+      36.367000579833984
+    ]
+  },
+  {
+    "file": "R7902287_018.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-24T17:02:15",
+    "latitude": 8.938,
+    "longitude": 67.05,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      1237.5
+    ],
+    "temp_range": [
+      5.9720001220703125,
+      28.84600067138672
+    ],
+    "sal_range": [
+      34.981998443603516,
+      36.51300048828125
+    ]
+  },
+  {
+    "file": "R7901136_082.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-24T13:22:00",
+    "latitude": 16.27,
+    "longitude": 69.306,
+    "institution": "IN",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 277,
+    "depth_range": [
+      0.30000001192092896,
+      1974.5999755859375
+    ],
+    "temp_range": [
+      3.194999933242798,
+      27.35099983215332
+    ],
+    "sal_range": [
+      34.8390007019043,
+      36.595001220703125
+    ]
+  },
+  {
+    "file": "R4903660_107.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-24T07:01:17",
+    "latitude": 17.385,
+    "longitude": 58.59,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2885,
+    "depth_range": [
+      0.10000000149011612,
+      1016.7999877929688
+    ],
+    "temp_range": [
+      8.853599548339844,
+      25.377500534057617
+    ],
+    "sal_range": [
+      35.41699981689453,
+      36.42300033569336
+    ]
+  },
+  {
+    "file": "R6990503_127.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-24T06:47:15",
+    "latitude": 0.122,
+    "longitude": 76.453,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2050,
+    "depth_range": [
+      0.4000000059604645,
+      1017.0
+    ],
+    "temp_range": [
+      6.71619987487793,
+      30.38290023803711
+    ],
+    "sal_range": [
+      34.547000885009766,
+      35.24800109863281
+    ]
+  },
+  {
+    "file": "R1902457_082.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-24T01:23:17",
+    "latitude": 6.003,
+    "longitude": 68.666,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 590,
+    "depth_range": [
+      2.200000047683716,
+      2000.5
+    ],
+    "temp_range": [
+      2.8057000637054443,
+      29.121000289916992
+    ],
+    "sal_range": [
+      34.79100036621094,
+      36.50299835205078
+    ]
+  },
+  {
+    "file": "R1902734_042.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T22:50:20",
+    "latitude": 22.165,
+    "longitude": 62.231,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1010,
+    "depth_range": [
+      0.10000000149011612,
+      2016.800048828125
+    ],
+    "temp_range": [
+      3.2060000896453857,
+      26.72599983215332
+    ],
+    "sal_range": [
+      34.854000091552734,
+      36.42399978637695
+    ]
+  },
+  {
+    "file": "R2903956_086.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T18:47:20",
+    "latitude": 23.393,
+    "longitude": 59.137,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 506,
+    "depth_range": [
+      0.30000001192092896,
+      1008.5999755859375
+    ],
+    "temp_range": [
+      8.616000175476074,
+      30.437000274658203
+    ],
+    "sal_range": [
+      35.374000549316406,
+      37.231998443603516
+    ]
+  },
+  {
+    "file": "R6990716_018.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T16:56:56",
+    "latitude": 10.95,
+    "longitude": 68.917,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      2005.9000244140625
+    ],
+    "temp_range": [
+      3.0,
+      28.385000228881836
+    ],
+    "sal_range": [
+      34.805999755859375,
+      36.492000579833984
+    ]
+  },
+  {
+    "file": "R4903839_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T14:50:20",
+    "latitude": 24.431,
+    "longitude": 59.75,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1003,
+    "depth_range": [
+      0.10000000149011612,
+      2003.4000244140625
+    ],
+    "temp_range": [
+      3.184000015258789,
+      31.18000030517578
+    ],
+    "sal_range": [
+      34.8489990234375,
+      37.16699981689453
+    ]
+  },
+  {
+    "file": "R5907141_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T14:46:20",
+    "latitude": 23.385,
+    "longitude": 59.408,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1022,
+    "depth_range": [
+      0.0,
+      2041.5999755859375
+    ],
+    "temp_range": [
+      2.9760000705718994,
+      32.111000061035156
+    ],
+    "sal_range": [
+      34.827999114990234,
+      37.29600143432617
+    ]
+  },
+  {
+    "file": "R5907092_080.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T13:29:00",
+    "latitude": 13.734,
+    "longitude": 63.728,
+    "institution": "IN",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 276,
+    "depth_range": [
+      0.30000001192092896,
+      1967.5
+    ],
+    "temp_range": [
+      3.1700000762939453,
+      26.4950008392334
+    ],
+    "sal_range": [
+      34.83399963378906,
+      36.25899887084961
+    ]
+  },
+  {
+    "file": "R4903783_058.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T13:26:00",
+    "latitude": 5.24,
+    "longitude": 67.376,
+    "institution": "IN",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 282,
+    "depth_range": [
+      0.4000000059604645,
+      2000.5
+    ],
+    "temp_range": [
+      2.811000108718872,
+      30.176000595092773
+    ],
+    "sal_range": [
+      34.78499984741211,
+      36.362998962402344
+    ]
+  },
+  {
+    "file": "R2903955_068.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T12:54:20",
+    "latitude": 23.759,
+    "longitude": 58.854,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1004,
+    "depth_range": [
+      0.30000001192092896,
+      2004.699951171875
+    ],
+    "temp_range": [
+      3.140000104904175,
+      30.976999282836914
+    ],
+    "sal_range": [
+      34.85300064086914,
+      37.10100173950195
+    ]
+  },
+  {
+    "file": "R3902657_045.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T11:46:00",
+    "latitude": 23.329,
+    "longitude": 61.277,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1003,
+    "depth_range": [
+      0.4000000059604645,
+      2002.800048828125
+    ],
+    "temp_range": [
+      3.4110000133514404,
+      27.184999465942383
+    ],
+    "sal_range": [
+      34.875999450683594,
+      37.027000427246094
+    ]
+  },
+  {
+    "file": "R1902751_072.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T10:31:36",
+    "latitude": 20.93,
+    "longitude": 62.303,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2669,
+    "depth_range": [
+      0.20000000298023224,
+      1991.800048828125
+    ],
+    "temp_range": [
+      3.328000068664551,
+      26.343299865722656
+    ],
+    "sal_range": [
+      34.85300064086914,
+      36.500999450683594
+    ]
+  },
+  {
+    "file": "R2903138_100.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T08:48:48",
+    "latitude": 6.485,
+    "longitude": 64.752,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1344,
+    "depth_range": [
+      0.5600000023841858,
+      2005.8800048828125
+    ],
+    "temp_range": [
+      2.928999900817871,
+      29.764999389648438
+    ],
+    "sal_range": [
+      34.79800033569336,
+      36.3380012512207
+    ]
+  },
+  {
+    "file": "R2902206_346.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-23T07:12:16",
+    "latitude": 9.996,
+    "longitude": 70.112,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.0,
+      1899.699951171875
+    ],
+    "temp_range": [
+      3.171999931335449,
+      28.475000381469727
+    ],
+    "sal_range": [
+      35.834999084472656,
+      37.060001373291016
+    ]
+  },
+  {
+    "file": "R2903140_100.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T21:54:13",
+    "latitude": 6.947,
+    "longitude": 67.748,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1382,
+    "depth_range": [
+      0.6000000238418579,
+      2007.5999755859375
+    ],
+    "temp_range": [
+      2.802999973297119,
+      29.32200050354004
+    ],
+    "sal_range": [
+      34.792999267578125,
+      36.0989990234375
+    ]
+  },
+  {
+    "file": "R7901016_074.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T17:44:30",
+    "latitude": 15.039,
+    "longitude": 58.887,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1003,
+    "depth_range": [
+      0.20000000298023224,
+      2006.9000244140625
+    ],
+    "temp_range": [
+      3.3540000915527344,
+      23.47100067138672
+    ],
+    "sal_range": [
+      34.85100173950195,
+      35.85300064086914
+    ]
+  },
+  {
+    "file": "R5907179_018.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T17:09:25",
+    "latitude": 11.7,
+    "longitude": 67.817,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.30000001192092896,
+      1976.0
+    ],
+    "temp_range": [
+      3.0959999561309814,
+      27.88800048828125
+    ],
+    "sal_range": [
+      34.808998107910156,
+      36.51300048828125
+    ]
+  },
+  {
+    "file": "R2903137_100.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T14:21:27",
+    "latitude": 8.965,
+    "longitude": 53.736,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1447,
+    "depth_range": [
+      0.47999998927116394,
+      2014.0799560546875
+    ],
+    "temp_range": [
+      3.0280001163482666,
+      25.6200008392334
+    ],
+    "sal_range": [
+      34.814998626708984,
+      35.388999938964844
+    ]
+  },
+  {
+    "file": "R1902286_039.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T13:15:28",
+    "latitude": 4.265,
+    "longitude": 63.564,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.099999904632568,
+      1982.0999755859375
+    ],
+    "temp_range": [
+      2.9030001163482666,
+      29.687999725341797
+    ],
+    "sal_range": [
+      34.792999267578125,
+      35.73500061035156
+    ]
+  },
+  {
+    "file": "R1902756_017.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T08:07:20",
+    "latitude": 14.281,
+    "longitude": 52.777,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 866,
+    "depth_range": [
+      0.10000000149011612,
+      1729.4000244140625
+    ],
+    "temp_range": [
+      4.0920000076293945,
+      25.170000076293945
+    ],
+    "sal_range": [
+      34.93000030517578,
+      35.933998107910156
+    ]
+  },
+  {
+    "file": "R4902626_105.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T04:21:00",
+    "latitude": 1.245,
+    "longitude": 55.25,
+    "institution": "ME",
+    "platform_type": "836",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1600,
+    "depth_range": [
+      0.0,
+      1981.800048828125
+    ],
+    "temp_range": [
+      3.062000036239624,
+      26.697999954223633
+    ],
+    "sal_range": [
+      34.78799819946289,
+      35.28200149536133
+    ]
+  },
+  {
+    "file": "R1902581_077.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-22T02:50:30",
+    "latitude": 3.572,
+    "longitude": 75.001,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1016,
+    "depth_range": [
+      0.0,
+      1991.9000244140625
+    ],
+    "temp_range": [
+      2.882999897003174,
+      28.97100067138672
+    ],
+    "sal_range": [
+      34.7869987487793,
+      35.849998474121094
+    ]
+  },
+  {
+    "file": "R5907107_043.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T23:50:34",
+    "latitude": 0.125,
+    "longitude": 77.959,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.0,
+      2009.300048828125
+    ],
+    "temp_range": [
+      2.5969998836517334,
+      29.71299934387207
+    ],
+    "sal_range": [
+      34.73099899291992,
+      35.25699996948242
+    ]
+  },
+  {
+    "file": "R2903956_085.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T17:01:20",
+    "latitude": 23.753,
+    "longitude": 58.836,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 523,
+    "depth_range": [
+      0.0,
+      1043.4000244140625
+    ],
+    "temp_range": [
+      8.527999877929688,
+      29.85099983215332
+    ],
+    "sal_range": [
+      35.36399841308594,
+      36.909000396728516
+    ]
+  },
+  {
+    "file": "R5907167_012.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T15:53:20",
+    "latitude": 14.733,
+    "longitude": 69.321,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1005,
+    "depth_range": [
+      0.4000000059604645,
+      2007.300048828125
+    ],
+    "temp_range": [
+      3.115000009536743,
+      27.312000274658203
+    ],
+    "sal_range": [
+      34.83399963378906,
+      36.560001373291016
+    ]
+  },
+  {
+    "file": "R1902755_012.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T15:53:20",
+    "latitude": 14.733,
+    "longitude": 69.321,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1005,
+    "depth_range": [
+      0.4000000059604645,
+      2007.300048828125
+    ],
+    "temp_range": [
+      3.115000009536743,
+      27.312000274658203
+    ],
+    "sal_range": [
+      34.83399963378906,
+      36.560001373291016
+    ]
+  },
+  {
+    "file": "R1902751_071.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T13:59:10",
+    "latitude": 20.966,
+    "longitude": 62.277,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2637,
+    "depth_range": [
+      0.30000001192092896,
+      2003.0999755859375
+    ],
+    "temp_range": [
+      3.2869999408721924,
+      26.790000915527344
+    ],
+    "sal_range": [
+      34.849998474121094,
+      36.45199966430664
+    ]
+  },
+  {
+    "file": "R4903839_068.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T12:57:20",
+    "latitude": 24.432,
+    "longitude": 59.859,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 996,
+    "depth_range": [
+      0.10000000149011612,
+      1993.5999755859375
+    ],
+    "temp_range": [
+      3.25,
+      30.204999923706055
+    ],
+    "sal_range": [
+      34.85300064086914,
+      36.92599868774414
+    ]
+  },
+  {
+    "file": "R5907141_068.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T12:46:20",
+    "latitude": 23.783,
+    "longitude": 59.124,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1007,
+    "depth_range": [
+      0.30000001192092896,
+      2010.9000244140625
+    ],
+    "temp_range": [
+      3.1679999828338623,
+      30.579999923706055
+    ],
+    "sal_range": [
+      34.84400177001953,
+      37.28300094604492
+    ]
+  },
+  {
+    "file": "R1902757_044.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T11:49:30",
+    "latitude": 20.975,
+    "longitude": 61.959,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 996,
+    "depth_range": [
+      0.0,
+      1988.5999755859375
+    ],
+    "temp_range": [
+      3.247999906539917,
+      25.743999481201172
+    ],
+    "sal_range": [
+      34.858001708984375,
+      36.40700149536133
+    ]
+  },
+  {
+    "file": "R2903955_067.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T10:48:20",
+    "latitude": 24.012,
+    "longitude": 58.72,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 988,
+    "depth_range": [
+      0.20000000298023224,
+      1979.699951171875
+    ],
+    "temp_range": [
+      3.236999988555908,
+      29.878999710083008
+    ],
+    "sal_range": [
+      34.85900115966797,
+      37.119998931884766
+    ]
+  },
+  {
+    "file": "R7902242_028.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T09:43:14",
+    "latitude": 2.4,
+    "longitude": 79.583,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 90,
+    "depth_range": [
+      1.5,
+      1863.5999755859375
+    ],
+    "temp_range": [
+      3.365000009536743,
+      29.46299934387207
+    ],
+    "sal_range": [
+      34.71200180053711,
+      35.10200119018555
+    ]
+  },
+  {
+    "file": "R2902273_231.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T09:32:25",
+    "latitude": 17.229,
+    "longitude": 68.245,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1051,
+    "depth_range": [
+      2.680000066757202,
+      1989.030029296875
+    ],
+    "temp_range": [
+      3.10578989982605,
+      27.187299728393555
+    ],
+    "sal_range": [
+      34.85279846191406,
+      36.639198303222656
+    ]
+  },
+  {
+    "file": "R2903464_077.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T05:28:43",
+    "latitude": 3.835,
+    "longitude": 76.234,
+    "institution": "AO",
+    "platform_type": "869",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 589,
+    "depth_range": [
+      2.0999999046325684,
+      1949.5999755859375
+    ],
+    "temp_range": [
+      3.083899974822998,
+      29.22800064086914
+    ],
+    "sal_range": [
+      34.797000885009766,
+      35.72700119018555
+    ]
+  },
+  {
+    "file": "R7902200_039.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-21T03:14:20",
+    "latitude": 6.739,
+    "longitude": 67.261,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1072,
+    "depth_range": [
+      4.25,
+      1997.22998046875
+    ],
+    "temp_range": [
+      2.8770599365234375,
+      29.072439193725586
+    ],
+    "sal_range": [
+      34.79159927368164,
+      36.0797004699707
+    ]
+  },
+  {
+    "file": "R1902734_041.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T22:53:20",
+    "latitude": 22.195,
+    "longitude": 62.322,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1009,
+    "depth_range": [
+      0.4000000059604645,
+      2014.9000244140625
+    ],
+    "temp_range": [
+      3.1989998817443848,
+      27.124000549316406
+    ],
+    "sal_range": [
+      34.85200119018555,
+      36.46500015258789
+    ]
+  },
+  {
+    "file": "R5907180_018.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T17:19:33",
+    "latitude": 17.367,
+    "longitude": 69.15,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.10000000149011612,
+      2028.5999755859375
+    ],
+    "temp_range": [
+      3.1570000648498535,
+      27.20599937438965
+    ],
+    "sal_range": [
+      34.81800079345703,
+      36.5989990234375
+    ]
+  },
+  {
+    "file": "R5907084_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T14:09:03",
+    "latitude": 18.267,
+    "longitude": 63.733,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      2001.0999755859375
+    ],
+    "temp_range": [
+      3.132999897003174,
+      26.743999481201172
+    ],
+    "sal_range": [
+      34.84700012207031,
+      36.566001892089844
+    ]
+  },
+  {
+    "file": "R1902672_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T14:08:30",
+    "latitude": 18.2,
+    "longitude": 69.767,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      2012.4000244140625
+    ],
+    "temp_range": [
+      3.125,
+      27.614999771118164
+    ],
+    "sal_range": [
+      34.83599853515625,
+      36.540000915527344
+    ]
+  },
+  {
+    "file": "R6990610_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T14:05:25",
+    "latitude": 21.15,
+    "longitude": 62.533,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1985.9000244140625
+    ],
+    "temp_range": [
+      3.2639999389648438,
+      26.82699966430664
+    ],
+    "sal_range": [
+      34.86000061035156,
+      36.441001892089844
+    ]
+  },
+  {
+    "file": "R7901128_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T13:56:22",
+    "latitude": 17.017,
+    "longitude": 65.183,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.4000000059604645,
+      1987.4000244140625
+    ],
+    "temp_range": [
+      3.1530001163482666,
+      26.601999282836914
+    ],
+    "sal_range": [
+      34.84700012207031,
+      36.430999755859375
+    ]
+  },
+  {
+    "file": "R2902272_231.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T05:39:13",
+    "latitude": 20.78,
+    "longitude": 62.317,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1713,
+    "depth_range": [
+      4.21999979019165,
+      1992.0799560546875
+    ],
+    "temp_range": [
+      3.307310104370117,
+      26.54990005493164
+    ],
+    "sal_range": [
+      34.869998931884766,
+      36.49359893798828
+    ]
+  },
+  {
+    "file": "R3902490_076.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T04:52:15",
+    "latitude": 0.661,
+    "longitude": 65.228,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2239,
+    "depth_range": [
+      0.0,
+      1994.4000244140625
+    ],
+    "temp_range": [
+      2.844899892807007,
+      29.371599197387695
+    ],
+    "sal_range": [
+      34.77899932861328,
+      35.97999954223633
+    ]
+  },
+  {
+    "file": "R2903145_064.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-20T01:12:05",
+    "latitude": 10.986,
+    "longitude": 53.973,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1423,
+    "depth_range": [
+      0.6399999856948853,
+      2017.0799560546875
+    ],
+    "temp_range": [
+      2.865000009536743,
+      23.69700050354004
+    ],
+    "sal_range": [
+      34.80400085449219,
+      35.52299880981445
+    ]
+  },
+  {
+    "file": "R1902660_037.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T18:25:06",
+    "latitude": 23.057,
+    "longitude": 61.224,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2660,
+    "depth_range": [
+      0.20000000298023224,
+      1996.199951171875
+    ],
+    "temp_range": [
+      3.380000114440918,
+      27.107200622558594
+    ],
+    "sal_range": [
+      34.87200164794922,
+      36.915000915527344
+    ]
+  },
+  {
+    "file": "R1902751_070.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T17:27:12",
+    "latitude": 20.974,
+    "longitude": 62.271,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2616,
+    "depth_range": [
+      0.30000001192092896,
+      2000.5999755859375
+    ],
+    "temp_range": [
+      3.26200008392334,
+      26.492599487304688
+    ],
+    "sal_range": [
+      34.847999572753906,
+      36.46900177001953
+    ]
+  },
+  {
+    "file": "R2903956_084.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T14:57:20",
+    "latitude": 24.042,
+    "longitude": 58.551,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 502,
+    "depth_range": [
+      0.20000000298023224,
+      1001.0999755859375
+    ],
+    "temp_range": [
+      8.869999885559082,
+      30.489999771118164
+    ],
+    "sal_range": [
+      35.4010009765625,
+      37.013999938964844
+    ]
+  },
+  {
+    "file": "R1902671_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T14:01:46",
+    "latitude": 19.083,
+    "longitude": 68.95,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.10000000149011612,
+      1983.0
+    ],
+    "temp_range": [
+      3.263000011444092,
+      27.694000244140625
+    ],
+    "sal_range": [
+      34.8489990234375,
+      36.441001892089844
+    ]
+  },
+  {
+    "file": "R2903149_064.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T13:44:15",
+    "latitude": 10.161,
+    "longitude": 59.889,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1434,
+    "depth_range": [
+      0.47999998927116394,
+      2008.56005859375
+    ],
+    "temp_range": [
+      2.9170000553131104,
+      25.81599998474121
+    ],
+    "sal_range": [
+      34.805999755859375,
+      35.854000091552734
+    ]
+  },
+  {
+    "file": "R2903142_100.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T13:03:24",
+    "latitude": 11.454,
+    "longitude": 62.14,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      30.0,
+      349.55999755859375
+    ],
+    "temp_range": [
+      -0.3370000123977661,
+      3.989000082015991
+    ],
+    "sal_range": [
+      3.6630001068115234,
+      7.988999843597412
+    ]
+  },
+  {
+    "file": "R6903059_491.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T11:45:30",
+    "latitude": 18.47,
+    "longitude": 60.233,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1006,
+    "depth_range": [
+      0.30000001192092896,
+      1976.5
+    ],
+    "temp_range": [
+      3.313999891281128,
+      25.270999908447266
+    ],
+    "sal_range": [
+      34.88399887084961,
+      36.42300033569336
+    ]
+  },
+  {
+    "file": "R1901897_265.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T11:43:38",
+    "latitude": 17.36,
+    "longitude": 62.364,
+    "institution": "BO",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 53,
+    "depth_range": [
+      24.5,
+      2002.300048828125
+    ],
+    "temp_range": [
+      3.0869998931884766,
+      25.716999053955078
+    ],
+    "sal_range": [
+      34.875999450683594,
+      36.63800048828125
+    ]
+  },
+  {
+    "file": "R4903839_067.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T10:54:20",
+    "latitude": 24.472,
+    "longitude": 59.975,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1000,
+    "depth_range": [
+      0.20000000298023224,
+      1996.5
+    ],
+    "temp_range": [
+      3.2690000534057617,
+      29.555999755859375
+    ],
+    "sal_range": [
+      34.85499954223633,
+      36.91699981689453
+    ]
+  },
+  {
+    "file": "R5907141_067.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T10:50:20",
+    "latitude": 24.06,
+    "longitude": 59.206,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 995,
+    "depth_range": [
+      0.30000001192092896,
+      1986.9000244140625
+    ],
+    "temp_range": [
+      3.2960000038146973,
+      31.084999084472656
+    ],
+    "sal_range": [
+      34.854000091552734,
+      37.24800109863281
+    ]
+  },
+  {
+    "file": "R2903955_066.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T08:53:20",
+    "latitude": 24.221,
+    "longitude": 58.719,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 997,
+    "depth_range": [
+      0.0,
+      1994.5999755859375
+    ],
+    "temp_range": [
+      3.2839999198913574,
+      30.548999786376953
+    ],
+    "sal_range": [
+      34.862998962402344,
+      37.064998626708984
+    ]
+  },
+  {
+    "file": "R6990700_031.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T08:23:58",
+    "latitude": 22.993,
+    "longitude": 60.853,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2716,
+    "depth_range": [
+      0.20000000298023224,
+      2000.4000244140625
+    ],
+    "temp_range": [
+      3.2320001125335693,
+      27.48200035095215
+    ],
+    "sal_range": [
+      34.85599899291992,
+      36.93600082397461
+    ]
+  },
+  {
+    "file": "R2902306_048.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-19T06:25:54",
+    "latitude": 18.719,
+    "longitude": 62.663,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1060,
+    "depth_range": [
+      4.059999942779541,
+      1997.550048828125
+    ],
+    "temp_range": [
+      3.0951600074768066,
+      26.492900848388672
+    ],
+    "sal_range": [
+      34.84130096435547,
+      36.502498626708984
+    ]
+  },
+  {
+    "file": "R2903147_064.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-18T17:14:29",
+    "latitude": 13.591,
+    "longitude": 62.052,
+    "institution": "AO",
+    "platform_type": "854",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1426,
+    "depth_range": [
+      0.7200000286102295,
+      2009.47998046875
+    ],
+    "temp_range": [
+      3.0759999752044678,
+      26.058000564575195
+    ],
+    "sal_range": [
+      34.834999084472656,
+      36.124000549316406
+    ]
+  },
+  {
+    "file": "R2902203_346.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-18T13:12:58",
+    "latitude": 14.979,
+    "longitude": 65.862,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.099999904632568,
+      1998.9000244140625
+    ],
+    "temp_range": [
+      2.997999906539917,
+      26.628000259399414
+    ],
+    "sal_range": [
+      13.642999649047852,
+      14.664999961853027
+    ]
+  },
+  {
+    "file": "R1902734_040.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T22:40:20",
+    "latitude": 22.192,
+    "longitude": 62.338,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 994,
+    "depth_range": [
+      0.10000000149011612,
+      1985.0999755859375
+    ],
+    "temp_range": [
+      3.2669999599456787,
+      27.410999298095703
+    ],
+    "sal_range": [
+      34.86000061035156,
+      36.45100021362305
+    ]
+  },
+  {
+    "file": "R6903139_398.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T21:05:30",
+    "latitude": 12.472,
+    "longitude": 50.048,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1022,
+    "depth_range": [
+      0.0,
+      2006.0999755859375
+    ],
+    "temp_range": [
+      3.2909998893737793,
+      29.23699951171875
+    ],
+    "sal_range": [
+      35.47999954223633,
+      36.89699935913086
+    ]
+  },
+  {
+    "file": "R6903141_394.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T21:02:30",
+    "latitude": 23.13,
+    "longitude": 59.925,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1017,
+    "depth_range": [
+      1.100000023841858,
+      1996.800048828125
+    ],
+    "temp_range": [
+      3.24399995803833,
+      29.760000228881836
+    ],
+    "sal_range": [
+      34.856998443603516,
+      37.26499938964844
+    ]
+  },
+  {
+    "file": "R1902751_069.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T20:55:21",
+    "latitude": 20.961,
+    "longitude": 62.249,
+    "institution": "IF",
+    "platform_type": "834",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 2625,
+    "depth_range": [
+      0.30000001192092896,
+      1989.0
+    ],
+    "temp_range": [
+      3.256999969482422,
+      26.35300064086914
+    ],
+    "sal_range": [
+      34.8489990234375,
+      36.4630012512207
+    ]
+  },
+  {
+    "file": "R5907085_067.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T14:05:26",
+    "latitude": 7.433,
+    "longitude": 69.283,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.10000000149011612,
+      2009.0
+    ],
+    "temp_range": [
+      2.7639999389648438,
+      28.433000564575195
+    ],
+    "sal_range": [
+      33.61199951171875,
+      36.36899948120117
+    ]
+  },
+  {
+    "file": "R6903150_109.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T13:48:20",
+    "latitude": 0.307,
+    "longitude": 79.051,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1009,
+    "depth_range": [
+      0.10000000149011612,
+      1977.199951171875
+    ],
+    "temp_range": [
+      2.947999954223633,
+      29.625999450683594
+    ],
+    "sal_range": [
+      34.76499938964844,
+      35.35599899291992
+    ]
+  },
+  {
+    "file": "R2902201_346.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T13:09:34",
+    "latitude": 22.07,
+    "longitude": 61.424,
+    "institution": "IN",
+    "platform_type": "846",
+    "parameters": [
+      "TEMP"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      4.300000190734863,
+      2000.199951171875
+    ],
+    "temp_range": [
+      3.1760001182556152,
+      25.878000259399414
+    ],
+    "sal_range": null
+  },
+  {
+    "file": "R2903956_083.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T12:57:20",
+    "latitude": 24.152,
+    "longitude": 58.377,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 514,
+    "depth_range": [
+      0.10000000149011612,
+      1025.199951171875
+    ],
+    "temp_range": [
+      8.810999870300293,
+      31.101999282836914
+    ],
+    "sal_range": [
+      35.39400100708008,
+      37.15299987792969
+    ]
+  },
+  {
+    "file": "R5907141_066.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T08:52:20",
+    "latitude": 24.006,
+    "longitude": 59.47,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1015,
+    "depth_range": [
+      0.0,
+      2027.199951171875
+    ],
+    "temp_range": [
+      3.1579999923706055,
+      31.12700080871582
+    ],
+    "sal_range": [
+      34.84299850463867,
+      37.23500061035156
+    ]
+  },
+  {
+    "file": "R4903839_066.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T08:46:20",
+    "latitude": 24.504,
+    "longitude": 60.161,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1026,
+    "depth_range": [
+      0.30000001192092896,
+      2048.5
+    ],
+    "temp_range": [
+      3.130000114440918,
+      29.350000381469727
+    ],
+    "sal_range": [
+      34.84400177001953,
+      36.900001525878906
+    ]
+  },
+  {
+    "file": "R2903955_065.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T06:54:20",
+    "latitude": 24.38,
+    "longitude": 58.934,
+    "institution": "IF",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1001,
+    "depth_range": [
+      0.4000000059604645,
+      1999.4000244140625
+    ],
+    "temp_range": [
+      3.0759999752044678,
+      29.923999786376953
+    ],
+    "sal_range": [
+      34.84700012207031,
+      37.18299865722656
+    ]
+  },
+  {
+    "file": "R2902771_219.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-17T05:24:25",
+    "latitude": 4.488,
+    "longitude": 77.465,
+    "institution": "HZ",
+    "platform_type": "841",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1977.9000244140625
+    ],
+    "temp_range": [
+      2.946000099182129,
+      28.95800018310547
+    ],
+    "sal_range": [
+      34.792999267578125,
+      35.16400146484375
+    ]
+  },
+  {
+    "file": "R6990715_017.nc",
+    "float_wmo": "Unknown",
+    "cycle_number": "Unknown",
+    "date": "2025-08-16T21:48:58",
+    "latitude": 10.333,
+    "longitude": 68.767,
+    "institution": "IN",
+    "platform_type": "844",
+    "parameters": [
+      "TEMP",
+      "PSAL"
+    ],
+    "measurements_count": 1,
+    "depth_range": [
+      0.20000000298023224,
+      1987.4000244140625
+    ],
+    "temp_range": [
+      3.0169999599456787,
+      28.086000442504883
+    ],
+    "sal_range": [
+      34.79800033569336,
+      36.45899963378906
+    ]
+  }
+]
