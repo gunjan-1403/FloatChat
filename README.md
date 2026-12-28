@@ -1,105 +1,138 @@
-# FloatChat
+# FloatChat — Oceanographic ARGO Telemetry & AI Research Workspace
 
-FloatChat provides tools for collecting and working with ARGO float data, building retrieval-augmented generation (RAG) datasets, and exploring processed profiles via an interactive ocean dashboard.
+FloatChat is a full-stack conversational AI and telemetry exploration platform for **ARGO autonomous ocean profiling floats** across the **Indian Ocean**, **Arabian Sea**, and **Bay of Bengal**. It pairs a **LangGraph ReAct agent** over **700 real ARGO CTD profiles** with a three-pane **Next.js** oceanographic console.
 
-- Data collection and preprocessing: Jupyter notebook (RealArgoDataCollector).
-- RAG pipeline and conversational agent: rag_01.py (Ollama + Chroma + BM25 via LangChain).
-- Interactive visualizations: app_dash_f.py (Streamlit + Plotly + Pydeck).
+---
 
-## Features
+## Architecture
 
-- Download and process ARGO profile files into RAG-optimized markdown documents.
-- Build a Chroma vector store and an ensemble retriever (semantic + BM25).
-- Conversational QA over processed ARGO documentation using a local Ollama LLM.
-- Streamlit dashboard with T-S diagrams, heatmaps, interactive maps and anomaly detection.
+```text
+Next.js 16 Workspace (TypeScript + Tailwind CSS)
+ ├── /api/argo-data  ──► Reads processed regional ARGO JSON summaries (offline-ready)
+ ├── /api/health     ──► Polls Python Agent API availability
+ └── /api/chat       ──► Proxies queries + basin context to FastAPI (:8000)
+                              │
+                              ▼
+                  FastAPI Backend (floatchat/)
+                              │
+                              ▼
+            LangGraph ReAct Agent (Gemini 2.0 Flash)
+               ├── search_profiles (region-filtered semantic search)
+               └── list_regions    (corpus coverage & counts)
+                              │
+                              ▼
+          ChromaDB + SentenceTransformers (all-MiniLM-L6-v2)
+          704 processed ARGO profile & regional Markdown docs
+```
 
-## Stack
+## Key Features
 
-- Language: Python (3.9+ recommended), Jupyter Notebook
-- Frameworks / runtimes: Streamlit (dashboard), LangChain (RAG pipeline), Ollama (local LLM host)
-- Notable libraries: pandas, numpy, plotly, pydeck, scipy, netCDF4, requests, tqdm, chardet, chromadb / Chroma
+- **Agentic RAG Backend (`floatchat/`)**: LangGraph tool-calling agent powered by Gemini 2.0 Flash and ChromaDB (`all-MiniLM-L6-v2` embeddings) with basin-scoped metadata filtering (`indian_ocean`, `arabian_sea`, `bay_of_bengal`).
+- **3-Pane Telemetry Console (`frontend/`)**:
+  - **Basin Explorer**: Filter 700 real ARGO profiles by ocean basin, WMO float ID, filename, or institution.
+  - **Conversational AI Workspace**: Domain-tuned assistant with WMO badge highlighting, regional context pills, and one-click *"Analyze WMO with FloatChat"* float inspection.
+  - **Spatial Basin Map & CTD Inspector**: Interactive SVG coordinate map (`30°E–110°E`, `45°S–30°N`) and depth (`dbar`), temperature (`°C`), and salinity (`psu`) range telemetry bars.
+- **Offline-Resilient UI**: The explorer, basin map, and CTD profile inspector load directly from processed dataset summaries and remain interactive even when the LLM server is offline.
 
-## Repository layout
+---
 
-- app_dash_f.py — Streamlit app for interactive dashboard and exploration.
-- rag_01.py — ArgoRAGConversational class and CLI for creating/using the RAG system.
-- Untitled.ipynb — Notebook implementing RealArgoDataCollector (index download, profile processing, RAG doc creation).
-- real_argo_data/ — expected data directory (downloaded profiles, processed docs, vector stores, logs).
-- .gitignore
+## Tech Stack
 
-How it fits together:
-- The notebook downloads ARGO indices and profile netCDF files, creates processed JSON/markdown documents for each region, and writes them to real_argo_data/documentation/processed.
-- rag_01.py reads those processed markdown docs, chunks text, creates or loads a Chroma vector store, configures an ensemble retriever (semantic + BM25) and sets up a conversational retrieval chain with LangChain and Ollama.
-- app_dash_f.py visualizes the processed data and summaries (uses Plotly for charts and Pydeck for maps).
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4 |
+| **Backend API** | FastAPI, Uvicorn, Pydantic |
+| **AI / RAG** | LangGraph, LangChain, Gemini 2.0 Flash (`langchain-google-genai`), ChromaDB, `sentence-transformers` |
+| **Data Processing** | Python, `netCDF4`, `xarray`, ARGO GDAC NetCDF profiles |
+
+---
+
+## Project Structure
+
+```text
+FloatChat/
+├── floatchat/                 # Python package: RAG ingestion, LangGraph agent & FastAPI server
+│   ├── agent/
+│   │   ├── agent.py           # LangGraph ReAct agent & system prompt
+│   │   └── tools.py           # ChromaDB search_profiles & list_regions tools
+│   ├── api/
+│   │   └── main.py            # FastAPI /health and /chat endpoints
+│   ├── ingestion/
+│   │   └── ingest.py          # Markdown -> ChromaDB ingestion with WMO/cycle extraction
+│   └── config.py              # Environment & path configuration
+├── frontend/                  # Next.js 16 3-zone telemetry & chat UI
+│   ├── app/                   # App Router pages & /api/* proxy routes
+│   ├── components/            # BasinMap, FloatExplorer, ChatWorkspace, ProfileInspector
+│   └── lib/types.ts           # Shared TypeScript interfaces
+├── real_argo_data/            # 700 ARGO profiles (NetCDF, JSON summaries, RAG Markdown docs)
+├── run_ingest.py              # One-shot ChromaDB ingestion entrypoint
+├── run_agent.py               # Interactive CLI chat entrypoint
+├── UI_GUIDE.md                # Abyssal Telemetry design system & layout spec
+└── pyproject.toml             # Python package dependencies
+```
+
+---
 
 ## Quickstart
 
-1. Create a virtual environment and install basic dependencies:
+### Prerequisites
+- **Python 3.11+**
+- **Node.js 20+** and `npm`
+- A **Google Gemini API key** ([Google AI Studio](https://aistudio.google.com/))
+
+### 1. Set Up the Python Backend
+
 ```bash
+# Create and activate a virtual environment
 python -m venv .venv
-source .venv/bin/activate      # macOS / Linux
-.venv\Scripts\activate         # Windows
+source .venv/bin/activate        # macOS / Linux
+.venv\Scripts\activate           # Windows
 
-pip install --upgrade pip
-pip install streamlit pandas numpy plotly pydeck scipy chardet requests tqdm netCDF4 langchain langchain-community chromadb
+# Install the floatchat package
+pip install -e .
 ```
 
-2. Start Ollama (or configure your LLM host)
-- rag_01.py defaults to Ollama at `http://localhost:11434`.
-- Ensure the models referenced in rag_01.py are available (e.g., LLM and embedding model names).
+Create a `.env` file in the repository root:
 
-3. Run the notebook to collect and preprocess ARGO data
-- Open and run `Untitled.ipynb` (or extract its logic into a script) to create `real_argo_data/` with processed documents:
+```env
+GOOGLE_API_KEY=your_gemini_api_key_here
+```
+
+### 2. Build the ChromaDB Vector Store
+
+Ingest the 704 processed ARGO Markdown documents into `chroma_db/`:
+
 ```bash
-jupyter notebook Untitled.ipynb
+python run_ingest.py
 ```
 
-4. Build / run the RAG pipeline
-- The script will load an existing Chroma store from `real_argo_data/vector_stores` or build one from processed docs.
+### 3. Start the FastAPI Agent Server
+
 ```bash
-python rag_01.py
-```
-- Programmatic usage:
-```python
-from rag_01 import ArgoRAGConversational
-
-rag = ArgoRAGConversational(data_dir="real_argo_data", ollama_url="http://localhost:11434")
-if rag.run():
-    print(rag.query("What is the typical temperature range in the Bay of Bengal?")["answer"])
+uvicorn floatchat.api.main:app --reload --port 8000
 ```
 
-5. Run the Streamlit dashboard
+*(Optional)* You can also test the agent directly in the terminal without the web UI:
 ```bash
-streamlit run app_dash_f.py
+python run_agent.py
 ```
-Open the printed URL (usually http://localhost:8501).
 
-## Configuration
+### 4. Start the Next.js Frontend
 
-- OLLAMA_URL: default `http://localhost:11434` (change when instantiating ArgoRAGConversational).
-- llm_model / embed_model: set to models available in your Ollama instance (defaults in `rag_01.py`).
-- DATA_DIR: default `real_argo_data` (pass a different path to ArgoRAGConversational if needed).
-- MAPBOX_API_KEY (optional): for better pydeck basemap tiles, set `MAPBOX_API_KEY` in the environment.
+In a second terminal:
 
-## Expected data structure (under real_argo_data/)
-- indices/ — downloaded index files
-- profiles/netcdf/ — downloaded netCDF files
-- profiles/processed/ — JSON summaries of profiles
-- documentation/processed/ — RAG-ready markdown (region summaries and per-profile docs)
-- vector_stores/ — Chroma persistence directory
-- logs/ — run logs for collector and RAG pipeline
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-## Troubleshooting
+Open **http://localhost:3000** in your browser. The header status pill will turn green (**Agent Online**) once connected to FastAPI on port `8000`.
 
-- Ollama connection issues: ensure Ollama is running at the configured URL and that model names match.
-- Chroma issues: confirm compatibility of installed chromadb/Chroma packages (APIs vary by version).
-- netCDF errors: corrupted or unexpected netCDF files may fail to parse — check logs in `real_argo_data/logs`.
-- Streamlit warnings: `app_dash_f.py` applies some CSS/config workarounds; ensure Streamlit is a compatible version.
+---
 
-## Development suggestions
+## Dataset Coverage
 
-- Add a `requirements.txt` or `pyproject.toml` to pin dependencies for reproducible environments.
-- Convert key notebook logic into a standalone `data_collector.py` with CLI flags for automation.
-- Add tests for document creation, chunking, and the retriever pipeline.
-- Add a LICENSE file.
-
+Processed from real **ARGO Global Data Assembly Centre (GDAC)** NetCDF float profiles:
+- **Regions**: Indian Ocean, Arabian Sea, Bay of Bengal (`700` downloaded profiles + regional summaries)
+- **Measured Parameters**: Pressure / Depth (`dbar`), Temperature (`°C`), Salinity (`psu`), float WMO identifiers, cycle numbers, coordinates, and timestamps.
