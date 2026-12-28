@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "floatchat"
+version = "0.1.0"
+description = "AI Agent and RAG backend for ARGO oceanographic float data"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb",
+    "sentence-transformers",
+    "langchain",
+    "langchain-core",
+    "langchain-google-genai",
+    "langgraph",
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "netCDF4",
+    "xarray",
+    "pydantic",
+    "python-dotenv",
+    "tqdm",
+    "rich",
+]
+
+[tool.setuptools.packages.find]
+include = ["floatchat*"]
